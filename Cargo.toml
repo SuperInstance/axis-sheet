@@ -1,0 +1,21 @@
+[package]
+name = "axis-sheet"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+description = "Draw a 2-axis spreadsheet and PPM heatmap from an already materialized slice."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/axis-sheet"
+homepage = "https://github.com/SuperInstance/axis-sheet"
+keywords = ["spreadsheet", "heatmap", "tensor", "axis"]
+categories = ["science", "visualization"]
+
+[lib]
+name = "axis_sheet"
+path = "src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
